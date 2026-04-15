@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Store POS Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <span>🛒 MINI STORE POS PRO</span>
+    <span class="order-info">Order ID: <span id="orderId">...</span></span>
+</header>
+
+<div class="container">
+    <div class="main-panel">
+        <div class="barcode-area">
+            <input type="text" id="barcodeInput" placeholder="QUÉT MÃ VẠCH HOẶC NHẬP TÊN SẢN PHẨM...">
+        </div>
+
+        <div class="cart-card">
+            <div class="cart-header"><h2>Giỏ hàng hiện tại</h2></div>
+            <div id="cartItems">
+                </div>
+            
+            <div class="total-section">
+                <div class="total">
+                    <span>Tổng thanh toán:</span>
+                    <span><span id="totalPrice">0</span>đ</span>
+                </div>
+                <textarea id="note" placeholder="Ghi chú đơn hàng (ví dụ: giao tận nơi, ít đường...)"></textarea>
+                <button class="order-btn" onclick="checkout()">THANH TOÁN & IN BILL (F9)</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
